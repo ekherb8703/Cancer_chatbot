@@ -244,7 +244,7 @@ if prompt := st.chat_input(f"{cancer_type} 관련 궁금한 점을 입력하세�
             try:
                 client = anthropic.Anthropic(api_key=api_key)
                 response = client.messages.create(
-                    model="claude-opus-4-5",
+                    model="claude-sonnet-4-6",
                     max_tokens=1000,
                     system=system_prompt,
                     messages=[{"role": m["role"], "content": m["content"]} for m in st.session_state.messages],
